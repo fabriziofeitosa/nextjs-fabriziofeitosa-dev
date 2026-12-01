@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter as FontSans } from "next/font/google";
 import { siteConfig } from "@/config/site";
-import "./globals.scss";
+import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { Providers } from "@/components/providers";
 import { SiteFooter } from "@/components/site-footer";
@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 
 const fontSans = FontSans({
   subsets: ["latin"],
-  variable: "--font-sans",
+  variable: "--font-inter",
 });
 
 export const metadata: Metadata = {
@@ -32,11 +32,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="pt-BR"
-      className="scroll-pt-[3.5rem]"
-      suppressHydrationWarning={true}
-    >
+    <html lang="pt-BR" className="scroll-pt-14" suppressHydrationWarning={true}>
       <body
         className={cn(
           "min-h-screen bg-background font-sans antialiased",

@@ -139,7 +139,7 @@ export default function PasswordGenerator() {
               </Button>
             </div>
           </div>
-          <output className="flex items-center w-full rounded-md border border-input bg-background px-3 py-2 text-base font-mono ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50">
+          <output className="flex items-center w-full rounded-md border border-input bg-background px-3 py-2 text-base font-mono ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50">
             {Array.from(password).map((char, index, chars) => (
               <span
                 key={`${char}-${chars.slice(0, index + 1).join("")}`}

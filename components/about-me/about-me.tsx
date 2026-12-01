@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { cn } from "@/lib/utils";
-import styles from "./about-me.module.scss";
+import styles from "./about-me.module.css";
 
 export default function AboutMe() {
   const [open, setOpen] = useState(false);

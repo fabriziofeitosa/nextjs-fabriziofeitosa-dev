@@ -28,11 +28,11 @@ Never bump more than once per task/change set. Never create a git commit, tag, o
 
 Use [SemVer](https://semver.org/): `MAJOR.MINOR.PATCH`.
 
-| Change | Increment | Example |
-| --- | --- | --- |
-| Bug fix, copy, styling, content, chore, docs, or internal refactor | PATCH | `0.1.0` → `0.1.1` |
-| New user-facing capability, page, or feature | MINOR | `0.1.0` → `0.2.0` |
-| Breaking change to public behavior or APIs | MAJOR | `0.1.0` → `1.0.0` |
+| Change                                                             | Increment | Example           |
+| ------------------------------------------------------------------ | --------- | ----------------- |
+| Bug fix, copy, styling, content, chore, docs, or internal refactor | PATCH     | `0.1.0` → `0.1.1` |
+| New user-facing capability, page, or feature                       | MINOR     | `0.1.0` → `0.2.0` |
+| Breaking change to public behavior or APIs                         | MAJOR     | `0.1.0` → `1.0.0` |
 
 If the change set mixes types, use the highest increment that applies. If unsure, use PATCH.
 
